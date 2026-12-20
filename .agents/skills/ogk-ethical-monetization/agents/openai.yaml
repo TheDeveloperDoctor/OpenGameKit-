@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Ethical Monetization"
+  short_description: "Check monetization ideas against the repo ethics rules"
+  default_prompt: "Use $ogk-ethical-monetization to review this monetization idea and suggest a compliant alternative."

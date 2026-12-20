@@ -1,0 +1,19 @@
+extends OGKTestCase
+## Tests for {{class_name}} (spec: {{spec_res}}).
+
+
+func test_trigger_emits_when_enabled() -> void:
+	var mechanic := {{class_name}}.new()
+	var calls := watch(mechanic.triggered)
+	assert_true(mechanic.trigger({"source": "test"}))
+	assert_eq(calls.size(), 1)
+
+
+func test_disabled_mechanic_has_no_effect() -> void:
+	var mechanic := {{class_name}}.new()
+	mechanic.enabled = false
+	assert_false(mechanic.trigger())
+
+
+func test_rules_from_spec() -> void:
+	pending("encode each rule in {{spec_res}} as an assertion, then delete this line")

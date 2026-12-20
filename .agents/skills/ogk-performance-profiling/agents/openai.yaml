@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Performance Profiling"
+  short_description: "Benchmark, compare baselines and read perf honestly"
+  default_prompt: "Use $ogk-performance-profiling to benchmark this change against the latest baseline and explain what the numbers mean."

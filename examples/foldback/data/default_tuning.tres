@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="FoldbackTuning" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://examples/foldback/scripts/sim/foldback_tuning.gd" id="1"]
+[ext_resource type="Script" path="res://addons/opengamekit/gameplay/difficulty_curve.gd" id="2"]
+
+[sub_resource type="Resource" id="Resource_curve"]
+script = ExtResource("2")
+ramp_seconds = 80.0
+exponent = 0.9
+start_level = 0.0
+
+[resource]
+script = ExtResource("1")
+difficulty = SubResource("Resource_curve")
+speed_easy = 3.0
+speed_hard = 8.0
+lead_in_rows = 3
+rows_easy = 6
+rows_hard = 4
+hazard_easy = 0.2
+hazard_hard = 0.42
+shift_easy = 0.05
+shift_hard = 0.18
+gem_chance = 0.14
+shield_chance = 0.012
+shield_min_level = 0.3
+decision_min_level = 0.1
+generator_attempts = 64
+clutch_rows = 1.25
+points_row = 1
+points_gem = 10
+points_clutch = 25
+points_perfect = 15
+combo_step = 5
+combo_max_multiplier = 8
+combo_timeout = 6.0

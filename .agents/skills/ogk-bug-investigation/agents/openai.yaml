@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Bug Investigation"
+  short_description: "Reproduce with seeds, failing test first, fix root cause"
+  default_prompt: "Use $ogk-bug-investigation to reproduce this FOLDBACK bug, write a failing test and fix the root cause."

@@ -1,0 +1,15 @@
+extends OGKTestCase
+
+
+func test_tap_inside_radius_hits() -> void:
+	assert_true({{pascal}}Rules.is_hit(Vector2(10, 0), Vector2.ZERO))
+	assert_false({{pascal}}Rules.is_hit(Vector2(500, 0), Vector2.ZERO))
+
+
+func test_centre_hits_score_full_points_times_multiplier() -> void:
+	assert_eq({{pascal}}Rules.points_for(Vector2.ZERO, Vector2.ZERO, 3), {{pascal}}Rules.BASE_POINTS * 3)
+
+
+func test_edge_hits_score_half() -> void:
+	var edge := Vector2({{pascal}}Rules.HIT_RADIUS, 0)
+	assert_eq({{pascal}}Rules.points_for(edge, Vector2.ZERO, 1), roundi({{pascal}}Rules.BASE_POINTS * 0.5))

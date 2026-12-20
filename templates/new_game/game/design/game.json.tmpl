@@ -1,0 +1,17 @@
+{
+  "$schema": "../../addons/opengamekit/schemas/game_spec.schema.json",
+  "spec_version": 1,
+  "id": "{{id}}",
+  "title": "{{title}}",
+  "pitch": "Tap the target before it moves; chain hits for a multiplier.",
+  "status": "experimental",
+  "platforms": ["android", "ios", "web", "windows", "macos", "linux"],
+  "controls": {"scheme": "one_finger", "actions": [{"gesture": "tap", "effect": "Hit the target"}]},
+  "session": {"min_seconds": 30, "max_seconds": 30, "restart": "instant"},
+  "core_loop": ["Target appears", "Player taps it", "Score and combo grow", "Run ends after 30 s"],
+  "mechanics": [],
+  "systems_used": ["OGKOneFingerInput", "OGKComboTracker", "OGKHighScoreTable", "OGKSfxSynth", "OGKAudioManager"],
+  "scenes": {"main": "res://game/main.tscn"},
+  "monetization": {"ads": "none", "iap": "none", "energy_system": false, "pay_to_win": false},
+  "acceptance": ["A new player understands the goal within 10 seconds", "Restart takes one tap"]
+}

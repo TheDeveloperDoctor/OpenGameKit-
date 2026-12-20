@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Mechanic Design"
+  short_description: "Spec-first mechanics with testable rules and tuning"
+  default_prompt: "Use $ogk-mechanic-design to specify, implement and test a new FOLDBACK mechanic."

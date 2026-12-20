@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../../addons/opengamekit/schemas/mechanic_spec.schema.json",
+  "spec_version": 1,
+  "id": "gems_and_combo",
+  "name": "Gems and combo",
+  "status": "implemented",
+  "summary": "Gems, clutch folds and perfect panels build a combo that multiplies all points.",
+  "trigger": {"input": "automatic"},
+  "rules": [
+    "Collecting a gem adds points_gem times the multiplier and one combo hit",
+    "Clearing a panel with all reachable gems collected is perfect: points_perfect and one combo hit",
+    "Clearing a panel whose reachable gems were all missed breaks the combo",
+    "The combo breaks after combo_timeout seconds without a hit",
+    "Multiplier is 1 + combo / combo_step, capped at combo_max_multiplier",
+    "Every row travelled adds points_row times the multiplier"
+  ],
+  "parameters": [
+    {"name": "points_gem", "type": "int", "source": "FoldbackTuning.points_gem"},
+    {"name": "points_perfect", "type": "int", "source": "FoldbackTuning.points_perfect"},
+    {"name": "points_row", "type": "int", "source": "FoldbackTuning.points_row"},
+    {"name": "combo_step", "type": "int", "source": "FoldbackTuning.combo_step"},
+    {"name": "combo_max_multiplier", "type": "int", "source": "FoldbackTuning.combo_max_multiplier"},
+    {"name": "combo_timeout", "type": "float", "source": "FoldbackTuning.combo_timeout"}
+  ],
+  "events": ["gem_collected", "panel_cleared", "score_changed", "foldback.gem"],
+  "implementation": ["res://examples/foldback/scripts/sim/foldback_sim.gd", "res://addons/opengamekit/scoring/combo_tracker.gd"],
+  "tests": ["res://tests/godot/foldback/test_foldback_sim.gd", "res://tests/godot/framework/test_combo_tracker.gd"]
+}

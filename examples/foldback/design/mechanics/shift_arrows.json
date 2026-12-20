@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../../addons/opengamekit/schemas/mechanic_spec.schema.json",
+  "spec_version": 1,
+  "id": "shift_arrows",
+  "name": "Shift arrows",
+  "status": "implemented",
+  "summary": "Arrow cells push the orb one lane sideways on its next row.",
+  "trigger": {"input": "automatic", "condition": "the orb enters an arrow cell"},
+  "rules": [
+    "Standing on a left arrow moves the orb one lane left on the next row",
+    "Standing on a right arrow moves the orb one lane right on the next row",
+    "An arrow pointing into a wall has no effect",
+    "Folding a panel reverses the direction of its arrows"
+  ],
+  "parameters": [
+    {"name": "shift_easy", "type": "float", "source": "FoldbackTuning.shift_easy"},
+    {"name": "shift_hard", "type": "float", "source": "FoldbackTuning.shift_hard"}
+  ],
+  "events": ["shifted"],
+  "implementation": ["res://examples/foldback/scripts/sim/foldback_panel.gd", "res://examples/foldback/scripts/sim/foldback_sim.gd"],
+  "tests": ["res://tests/godot/foldback/test_foldback_panel.gd", "res://tests/godot/foldback/test_foldback_sim.gd"]
+}

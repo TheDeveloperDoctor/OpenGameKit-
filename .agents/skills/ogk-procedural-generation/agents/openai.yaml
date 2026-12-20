@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Procedural Generation"
+  short_description: "Seeded, fair procedural generators with tests"
+  default_prompt: "Use $ogk-procedural-generation to change FOLDBACK panel generation while keeping every panel fair and seeds deterministic."

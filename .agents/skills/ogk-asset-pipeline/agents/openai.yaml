@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Asset Pipeline"
+  short_description: "Licensed assets, import settings and procedural first"
+  default_prompt: "Use $ogk-asset-pipeline to add this asset with a license record and correct import settings."

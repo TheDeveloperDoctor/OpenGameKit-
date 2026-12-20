@@ -1,0 +1,29 @@
+# Godot
+.godot/
+*.translation
+/build/
+/android/
+export_credentials.cfg
+
+# OpenGameKit local state (AI usage ledger, reports, generated context)
+.ogk/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.coverage
+
+# Secrets — never commit
+.env
+.env.*
+*.keystore
+*.jks
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

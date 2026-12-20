@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK GDScript"
+  short_description: "Typed, documented GDScript that passes ogk validate"
+  default_prompt: "Use $ogk-gdscript to write or review this GDScript so it passes ogk validate and ogk docs --check."

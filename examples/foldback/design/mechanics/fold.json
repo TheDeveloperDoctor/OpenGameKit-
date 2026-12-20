@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../../addons/opengamekit/schemas/mechanic_spec.schema.json",
+  "spec_version": 1,
+  "id": "fold",
+  "name": "Fold",
+  "status": "implemented",
+  "summary": "A tap mirrors the next unentered panel across the track centre.",
+  "trigger": {"input": "tap", "condition": "run is playing and an unentered panel exists"},
+  "rules": [
+    "Only the first panel whose start row is ahead of the player can be folded",
+    "Folding maps lane i to lane 3 - i and swaps left/right arrows",
+    "Tapping again unfolds the panel (fold is a toggle)",
+    "A panel the player has entered can no longer be folded",
+    "The lane count is even so no lane is its own mirror image",
+    "A fold within clutch_rows of entering, when the other orientation would have been lethal, is a clutch"
+  ],
+  "parameters": [
+    {"name": "clutch_rows", "type": "float", "source": "FoldbackTuning.clutch_rows", "description": "Late-fold window in rows"},
+    {"name": "points_clutch", "type": "int", "source": "FoldbackTuning.points_clutch"}
+  ],
+  "events": ["panel_folded", "panel_entered", "foldback.fold"],
+  "implementation": ["res://examples/foldback/scripts/sim/foldback_sim.gd", "res://examples/foldback/scripts/sim/foldback_panel.gd", "res://examples/foldback/scripts/view/panel_view.gd"],
+  "tests": ["res://tests/godot/foldback/test_foldback_panel.gd", "res://tests/godot/foldback/test_foldback_sim.gd"]
+}

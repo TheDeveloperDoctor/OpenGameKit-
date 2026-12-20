@@ -1,0 +1,17 @@
+class_name {{pascal}}Rules
+extends RefCounted
+## Scoring rules for the starter game, kept free of nodes so tests can run them headlessly.
+
+const BASE_POINTS := 10
+const HIT_RADIUS := 90.0
+const RUN_SECONDS := 30.0
+
+
+static func is_hit(tap: Vector2, target: Vector2, radius: float = HIT_RADIUS) -> bool:
+	return tap.distance_to(target) <= radius
+
+
+## Closer taps score more: full points at the centre, half at the edge.
+static func points_for(tap: Vector2, target: Vector2, multiplier: int, radius: float = HIT_RADIUS) -> int:
+	var accuracy := 1.0 - clampf(tap.distance_to(target) / radius, 0.0, 1.0) * 0.5
+	return roundi(BASE_POINTS * accuracy) * multiplier

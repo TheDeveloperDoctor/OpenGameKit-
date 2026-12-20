@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dw3755yl2i8m3"
+
+[deps]
+
+files=["res://examples/foldback/i18n/strings.en.translation", "res://examples/foldback/i18n/strings.es.translation", "res://examples/foldback/i18n/strings.pt_BR.translation"]
+
+source_file="res://examples/foldback/i18n/strings.csv"
+dest_files=["res://examples/foldback/i18n/strings.en.translation", "res://examples/foldback/i18n/strings.es.translation", "res://examples/foldback/i18n/strings.pt_BR.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
