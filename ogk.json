@@ -1,0 +1,15 @@
+{
+  "name": "OpenGameKit",
+  "godot": {"min_version": "4.4", "tested_version": "4.7.2"},
+  "games": [
+    {"id": "foldback", "path": "examples/foldback", "spec": "examples/foldback/design/game.json"}
+  ],
+  "tests": {"godot_dirs": ["res://tests/godot"], "python": "tests/cli"},
+  "validate": {
+    "roots": ["addons", "examples", "tests", "benchmarks"],
+    "framework_root": "addons/opengamekit",
+    "max_file_lines": 300,
+    "ignore": []
+  },
+  "benchmarks": {"scene": "res://benchmarks/foldback_benchmark.tscn", "results_dir": "benchmarks/results"}
+}

@@ -1,0 +1,34 @@
+name: Bug report
+description: Something in the framework, FOLDBACK or the ogk CLI does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: For FOLDBACK, include the seed shown on the results screen (replay with `-- --seed=N`).
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: "`ogk doctor` output"
+      render: text
+  - type: textarea
+    id: report
+    attributes:
+      label: Test / validation output
+      description: Relevant part of `ogk test --json` or `ogk validate --json` (remove anything private).
+      render: json
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      placeholder: "e.g. Android 13 (Redmi Note 10), Web/Chrome, Windows 11"

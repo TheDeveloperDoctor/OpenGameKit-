@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Game Testing"
+  short_description: "Headless OGKTestCase tests and test report reading"
+  default_prompt: "Use $ogk-game-testing to write deterministic OGKTestCase tests for this behaviour and run ogk test."

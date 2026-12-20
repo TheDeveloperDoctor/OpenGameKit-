@@ -1,0 +1,54 @@
+; Engine configuration file.
+; The repository root is a single Godot project so the framework addon,
+; the FOLDBACK example, tests and benchmarks share one import cache.
+; See docs/decisions/0001-single-godot-project.md.
+
+config_version=5
+
+[application]
+
+config/name="OpenGameKit"
+config/description="Open-source, AI-native game framework for Godot 4. Ships with the FOLDBACK demo."
+run/main_scene="res://examples/foldback/scenes/menu.tscn"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+OGK="*res://addons/opengamekit/core/ogk.gd"
+
+[debug]
+
+gdscript/warnings/untyped_declaration=1
+gdscript/warnings/unsafe_property_access=1
+gdscript/warnings/unsafe_method_access=1
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/window_width_override=405
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/opengamekit/plugin.cfg")
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://examples/foldback/i18n/strings.en.translation", "res://examples/foldback/i18n/strings.es.translation", "res://examples/foldback/i18n/strings.pt_BR.translation")
+
+[physics]
+
+common/physics_ticks_per_second=60
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.055, 0.055, 0.086, 1)
+2d/snap/snap_2d_transforms_to_pixel=false

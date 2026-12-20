@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Godot Scenes"
+  short_description: "Build thin, testable Godot scenes the OGK way"
+  default_prompt: "Use $ogk-godot-scenes to add a new scene, wire it to OGK services and cover it with a scene test."

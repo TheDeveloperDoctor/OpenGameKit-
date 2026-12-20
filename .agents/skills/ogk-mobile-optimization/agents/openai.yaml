@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Mobile Optimization"
+  short_description: "Apply OGK mobile patterns: pooling, redraws, safe areas"
+  default_prompt: "Use $ogk-mobile-optimization to review this change for low-end Android and Web performance pitfalls."

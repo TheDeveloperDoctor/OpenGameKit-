@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Accessibility"
+  short_description: "Audit one-finger, keyboard, motion and colour access"
+  default_prompt: "Use $ogk-accessibility to audit this screen or mechanic for one-finger, keyboard and reduced-motion play."

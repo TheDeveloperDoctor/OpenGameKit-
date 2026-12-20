@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../addons/opengamekit/schemas/game_spec.schema.json",
+  "spec_version": 1,
+  "id": "foldback",
+  "title": "FOLDBACK",
+  "pitch": "Your orb runs up a four-lane paper track. Tap to fold the next panel over its centre crease, mirroring spikes, gems and arrows, so your path stays safe.",
+  "status": "implemented",
+  "platforms": ["android", "ios", "web", "windows", "macos", "linux"],
+  "controls": {
+    "scheme": "one_finger",
+    "actions": [
+      {"gesture": "tap", "effect": "Fold (mirror) the next panel the orb has not entered; tap again to unfold"},
+      {"gesture": "keyboard ui_accept", "effect": "Same as tap (accessibility)"}
+    ]
+  },
+  "session": {"min_seconds": 15, "max_seconds": 90, "restart": "instant"},
+  "core_loop": [
+    "Read the highlighted next panel and the dotted path preview",
+    "Tap to fold it if the path hits a spike or misses gems",
+    "Survive, collect gems, chain combos and clutch folds",
+    "Die, see the score, retry in one tap"
+  ],
+  "mechanics": [
+    "mechanics/fold.json",
+    "mechanics/shift_arrows.json",
+    "mechanics/gems_and_combo.json",
+    "mechanics/shield.json",
+    "mechanics/procedural_panels.json"
+  ],
+  "systems_used": [
+    "OGKOneFingerInput", "OGKStateMachine", "OGKEventBus", "OGKObjectPool", "OGKDifficultyCurve",
+    "OGKHealth", "OGKComboTracker", "OGKHighScoreTable", "OGKAchievements", "OGKSaveStore", "OGKSettings",
+    "OGKAudioManager", "OGKSfxSynth", "OGKSceneManager", "OGKCameraShake2D", "OGKThemeFactory", "OGKUIKit",
+    "OGKSafeAreaContainer", "OGKSettingsPanel", "OGKLocale", "OGKPlatform", "OGKDebugOverlay"
+  ],
+  "tuning": "res://examples/foldback/data/default_tuning.tres",
+  "scenes": {
+    "main": "res://examples/foldback/scenes/menu.tscn",
+    "game": "res://examples/foldback/scenes/game.tscn",
+    "world": "res://examples/foldback/scenes/world.tscn"
+  },
+  "difficulty": {
+    "curve": "FoldbackTuning.difficulty (OGKDifficultyCurve), 80 s ramp, exponent 0.9",
+    "scales": ["speed 3 → 8 rows/s", "panel rows 6 → 4", "spike chance 0.20 → 0.42", "arrow chance 0.05 → 0.18"]
+  },
+  "scoring": {
+    "row": "1 × multiplier", "gem": "10 × multiplier", "clutch_fold": "25 × multiplier", "perfect_panel": "15 × multiplier",
+    "multiplier": "1 + combo / 5, max 8; combo breaks after 6 s idle or when a panel's reachable gems are all missed"
+  },
+  "monetization": {"ads": "none", "iap": "none", "energy_system": false, "pay_to_win": false},
+  "accessibility": {
+    "one_finger": true,
+    "keyboard_play": true,
+    "shapes_not_only_colour": "spikes are triangles, gems diamonds, arrows chevrons, shields rings",
+    "reduced_motion_setting": true,
+    "path_preview_setting": true,
+    "min_touch_target_px": 88
+  },
+  "acceptance": [
+    "Rules understandable within 10 seconds (tutorial overlay + path preview)",
+    "Every generated panel is survivable from every lane (test_foldback_generator)",
+    "An attentive player can survive 90 s on any seed; an idle player dies quickly (test_foldback_playthrough)",
+    "Retry starts a new run immediately without reloading the scene (test_game_scene)",
+    "No ads, no energy, no waiting, no pay-to-win"
+  ]
+}

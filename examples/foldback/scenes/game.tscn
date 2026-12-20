@@ -1,0 +1,29 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://examples/foldback/scripts/game.gd" id="1"]
+[ext_resource type="PackedScene" path="res://examples/foldback/scenes/world.tscn" id="2"]
+[ext_resource type="Script" path="res://addons/opengamekit/input/one_finger_input.gd" id="3"]
+[ext_resource type="Script" path="res://examples/foldback/scripts/ui/hud.gd" id="4"]
+[ext_resource type="Script" path="res://examples/foldback/scripts/ui/tutorial_overlay.gd" id="5"]
+[ext_resource type="Script" path="res://examples/foldback/scripts/ui/pause_menu.gd" id="6"]
+[ext_resource type="Script" path="res://examples/foldback/scripts/ui/results_screen.gd" id="7"]
+
+[node name="Game" type="Node"]
+script = ExtResource("1")
+
+[node name="World" parent="." instance=ExtResource("2")]
+
+[node name="Input" type="Node" parent="."]
+script = ExtResource("3")
+
+[node name="Hud" type="CanvasLayer" parent="."]
+script = ExtResource("4")
+
+[node name="Tutorial" type="CanvasLayer" parent="."]
+script = ExtResource("5")
+
+[node name="Pause" type="CanvasLayer" parent="."]
+script = ExtResource("6")
+
+[node name="Results" type="CanvasLayer" parent="."]
+script = ExtResource("7")

@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK UI and UX"
+  short_description: "Menus, HUD and overlays with the OGK UI kit"
+  default_prompt: "Use $ogk-ui-ux to add a new FOLDBACK overlay with translated text, safe areas and keyboard focus."

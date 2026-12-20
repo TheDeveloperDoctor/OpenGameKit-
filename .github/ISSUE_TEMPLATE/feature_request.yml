@@ -1,0 +1,23 @@
+name: Feature request
+description: Propose a framework system, CLI command, skill or template
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to build, and what is hard today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: API sketch, command, or behaviour. Check ROADMAP.md first.
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraints
+      options:
+        - label: Works without paid services or an API key
+        - label: Reasonable on low-end Android phones

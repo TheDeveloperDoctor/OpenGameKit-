@@ -1,0 +1,19 @@
+class_name {{class_name}}
+extends RefCounted
+## {{summary}}
+##
+## Pure gameplay logic for the "{{id}}" mechanic (spec: {{spec_res}}).
+## Keep rendering, input and audio out of this class so it stays testable
+## headlessly; drive presentation from its signals.
+
+signal triggered(payload: Dictionary)
+
+var enabled: bool = true
+
+
+## Applies the mechanic once. Returns true when it had an effect.
+func trigger(payload: Dictionary = {}) -> bool:
+	if not enabled:
+		return false
+	triggered.emit(payload)
+	return true

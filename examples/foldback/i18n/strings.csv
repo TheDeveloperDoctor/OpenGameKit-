@@ -1,0 +1,47 @@
+keys,en,es,pt_BR
+GAME_TITLE,FOLDBACK,FOLDBACK,FOLDBACK
+MENU_PLAY,PLAY,JUGAR,JOGAR
+MENU_SETTINGS,SETTINGS,AJUSTES,AJUSTES
+MENU_ACHIEVEMENTS,ACHIEVEMENTS,LOGROS,CONQUISTAS
+MENU_BEST,BEST %d,MEJOR %d,RECORDE %d
+MENU_FOOTER,Built with OpenGameKit · MIT licensed,Hecho con OpenGameKit · licencia MIT,Feito com OpenGameKit · licença MIT
+TUTORIAL_LINE_1,TAP to flip the next panel,TOCA para voltear el siguiente panel,TOQUE para virar o próximo painel
+TUTORIAL_LINE_2,Avoid red spikes · grab gold gems,Evita los picos rojos · recoge gemas,Evite os espinhos vermelhos · pegue as gemas
+TUTORIAL_LINE_3,Arrows push you sideways,Las flechas te empujan de lado,As setas empurram você para o lado
+TUTORIAL_START,Tap to start,Toca para empezar,Toque para começar
+HUD_BEST,BEST %d,MEJOR %d,RECORDE %d
+HUD_PAUSE,Pause,Pausa,Pausar
+PAUSE_TITLE,PAUSED,PAUSA,PAUSADO
+PAUSE_RESUME,RESUME,CONTINUAR,CONTINUAR
+PAUSE_QUIT,QUIT TO MENU,SALIR AL MENÚ,SAIR PARA O MENU
+RESULTS_TITLE,FOLDED,PLEGADO,DOBRADO
+RESULTS_NEW_BEST,NEW BEST!,¡NUEVO RÉCORD!,NOVO RECORDE!
+RESULTS_STATS,Time %.1fs · Gems %d · Clutch %d · Combo %d,Tiempo %.1fs · Gemas %d · Al límite %d · Combo %d,Tempo %.1fs · Gemas %d · No limite %d · Combo %d
+RESULTS_RETRY,RETRY,REINTENTAR,TENTAR DE NOVO
+RESULTS_MENU,MENU,MENÚ,MENU
+POPUP_CLUTCH,CLUTCH!,¡AL LÍMITE!,NO LIMITE!
+POPUP_PERFECT,PERFECT,PERFECTO,PERFEITO
+POPUP_SHIELD,SHIELD,ESCUDO,ESCUDO
+UI_BACK,BACK,VOLVER,VOLTAR
+SETTINGS_TITLE,SETTINGS,AJUSTES,AJUSTES
+SETTINGS_MASTER,Master volume,Volumen general,Volume geral
+SETTINGS_SFX,Sound effects,Efectos de sonido,Efeitos sonoros
+SETTINGS_MUSIC,Music,Música,Música
+SETTINGS_HAPTICS,Vibration,Vibración,Vibração
+SETTINGS_REDUCED_MOTION,Reduce motion,Reducir movimiento,Reduzir movimento
+SETTINGS_SHOW_FPS,Show performance overlay,Mostrar rendimiento,Mostrar desempenho
+SETTINGS_LANGUAGE,Language,Idioma,Idioma
+SETTINGS_PATH_PREVIEW,Show path preview,Mostrar trayectoria,Mostrar trajetória
+ACH_TITLE,ACHIEVEMENTS,LOGROS,CONQUISTAS
+ACH_FIRST_FOLD,First Fold,Primer pliegue,Primeira dobra
+ACH_FIRST_FOLD_DESC,Flip a panel.,Voltea un panel.,Vire um painel.
+ACH_SURVIVOR_30,Half Minute,Medio minuto,Meio minuto
+ACH_SURVIVOR_30_DESC,Survive 30 seconds in one run.,Sobrevive 30 segundos en una partida.,Sobreviva 30 segundos em uma partida.
+ACH_SURVIVOR_60,Full Minute,Minuto completo,Minuto completo
+ACH_SURVIVOR_60_DESC,Survive 60 seconds in one run.,Sobrevive 60 segundos en una partida.,Sobreviva 60 segundos em uma partida.
+ACH_CLUTCH_10,Nerves of Paper,Nervios de papel,Nervos de papel
+ACH_CLUTCH_10_DESC,Make 10 clutch flips in one run.,Haz 10 volteos al límite en una partida.,Faça 10 viradas no limite em uma partida.
+ACH_GEMS_100,Gem Hoarder,Acaparador de gemas,Colecionador de gemas
+ACH_GEMS_100_DESC,Collect 100 gems in total.,Recoge 100 gemas en total.,Colete 100 gemas no total.
+ACH_COMBO_20,Paper Chain,Cadena de papel,Corrente de papel
+ACH_COMBO_20_DESC,Reach a 20 combo.,Alcanza un combo de 20.,Alcance um combo de 20.

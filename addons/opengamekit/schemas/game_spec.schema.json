@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opengamekit.dev/schemas/game_spec.schema.json",
+  "title": "OpenGameKit game design spec",
+  "description": "Machine-readable game design document. Validated by `ogk validate` (rules SPEC001-SPEC004).",
+  "type": "object",
+  "required": ["spec_version", "id", "title", "pitch", "status", "controls", "session", "core_loop", "mechanics", "systems_used", "monetization"],
+  "additionalProperties": false,
+  "properties": {
+    "spec_version": {"type": "integer", "enum": [1]},
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+    "title": {"type": "string", "minLength": 1},
+    "pitch": {"type": "string", "minLength": 10},
+    "status": {"type": "string", "enum": ["planned", "experimental", "implemented"]},
+    "platforms": {"type": "array", "items": {"type": "string", "enum": ["android", "ios", "web", "windows", "macos", "linux"]}},
+    "controls": {
+      "type": "object",
+      "required": ["scheme", "actions"],
+      "properties": {
+        "scheme": {"type": "string", "enum": ["one_finger", "touch", "keyboard", "gamepad", "mixed"]},
+        "actions": {"type": "array", "minItems": 1, "items": {
+          "type": "object", "required": ["gesture", "effect"],
+          "properties": {"gesture": {"type": "string"}, "effect": {"type": "string"}}
+        }}
+      }
+    },
+    "session": {
+      "type": "object",
+      "required": ["min_seconds", "max_seconds", "restart"],
+      "properties": {
+        "min_seconds": {"type": "number", "minimum": 0},
+        "max_seconds": {"type": "number", "minimum": 0},
+        "restart": {"type": "string", "enum": ["instant", "menu", "checkpoint"]}
+      }
+    },
+    "core_loop": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "mechanics": {"type": "array", "items": {"type": "string", "pattern": "\\.json$"}},
+    "systems_used": {"type": "array", "items": {"type": "string", "pattern": "^[A-Z]\\w*$"}},
+    "tuning": {"type": "string", "pattern": "^res://"},
+    "scenes": {"type": "object"},
+    "difficulty": {"type": "object"},
+    "scoring": {"type": "object"},
+    "monetization": {
+      "type": "object",
+      "required": ["ads", "iap", "energy_system", "pay_to_win"],
+      "properties": {
+        "ads": {"type": "string", "enum": ["none", "optional_rewarded", "interstitial"]},
+        "iap": {"type": "string", "enum": ["none", "cosmetic", "remove_ads", "content"]},
+        "energy_system": {"type": "boolean"},
+        "pay_to_win": {"type": "boolean", "enum": [false]}
+      }
+    },
+    "accessibility": {"type": "object"},
+    "acceptance": {"type": "array", "items": {"type": "string"}}
+  }
+}

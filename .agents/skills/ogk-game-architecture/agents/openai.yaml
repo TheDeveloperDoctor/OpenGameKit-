@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Game Architecture"
+  short_description: "Place code in the right OGK layer and keep ARCH001"
+  default_prompt: "Use $ogk-game-architecture to decide where a new FOLDBACK system should live and how it should connect to the framework."

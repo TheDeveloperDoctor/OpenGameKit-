@@ -1,0 +1,11 @@
+# AGENTS.md — {{title}}
+
+Built on OpenGameKit. Before changing code:
+
+1. `ogk context` — read `.ogk/context.md` for the current class/scene map.
+2. Make the change. Rules go in pure `RefCounted` classes (see `game/rules.gd`); scenes only wire things up.
+3. `ogk validate` and `ogk test` must pass. Fix findings by rule ID (GD001, ARCH001, …).
+4. Update `game/design/game.json` when you add or change a mechanic.
+
+Typed GDScript only. No secrets in the repo. Framework code in `addons/opengamekit` must not reference `game/`.
+Repository skills live in `.agents/skills/` (invoke with `$skill-name` in Codex).

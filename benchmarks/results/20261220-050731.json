@@ -1,0 +1,59 @@
+{
+  "config": {
+    "frames": 1800,
+    "seed": 7,
+    "sim_step": 0.0166666666666667
+  },
+  "environment": {
+    "cores": 8,
+    "cpu": "Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz",
+    "debug_build": true,
+    "display_driver": "headless",
+    "godot": "4.7.2-stable (official)",
+    "os": "Linux",
+    "rendering_method": "gl_compatibility"
+  },
+  "game_scene": {
+    "autopilot_deaths": 0,
+    "avg_ms": 0.412644444205281,
+    "count": 1800,
+    "max_ms": 4.61999988555908,
+    "max_nodes": 91,
+    "note": "CPU ms of game logic + view updates per simulated frame; excludes GPU rendering",
+    "p50_ms": 0.312000006437302,
+    "p95_ms": 0.878000020980835,
+    "p99_ms": 2.01300001144409,
+    "rows_travelled": 122
+  },
+  "micro": {
+    "object_pool": {
+      "count": 20000,
+      "per_second": 315636.639101067,
+      "total_ms": 63.364,
+      "unit": "acquire_release_cycles",
+      "us_each": 3.1682
+    },
+    "panel_generation": {
+      "count": 2000,
+      "per_second": 4658.90958221228,
+      "total_ms": 429.285,
+      "unit": "panels",
+      "us_each": 214.6425
+    },
+    "save_store_roundtrip": {
+      "count": 50,
+      "per_second": 467.381448695538,
+      "total_ms": 106.979,
+      "unit": "roundtrips_200_keys",
+      "us_each": 2139.58
+    },
+    "sim_steps": {
+      "count": 7200,
+      "per_second": 35594.7537287976,
+      "total_ms": 202.277,
+      "unit": "frames",
+      "us_each": 28.0940277777778
+    }
+  },
+  "tool": "ogk-benchmark"
+}

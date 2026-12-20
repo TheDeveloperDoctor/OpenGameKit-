@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Game Balancing"
+  short_description: "Tune FOLDBACK with tuning resources and autopilot runs"
+  default_prompt: "Use $ogk-game-balancing to make FOLDBACK harder after the first minute without breaking fairness."

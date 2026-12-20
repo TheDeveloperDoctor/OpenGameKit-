@@ -1,0 +1,4 @@
+interface:
+  display_name: "OGK Release Prep"
+  short_description: "Verify, bump versions, changelog and export builds"
+  default_prompt: "Use $ogk-release-prep to prepare the next release: run the gate, bump versions, update the changelog and export builds."

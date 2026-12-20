@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../../addons/opengamekit/schemas/mechanic_spec.schema.json",
+  "spec_version": 1,
+  "id": "shield",
+  "name": "Shield power-up",
+  "status": "implemented",
+  "summary": "A rare ring pickup absorbs the next spike hit.",
+  "trigger": {"input": "automatic", "condition": "the orb enters a shield cell"},
+  "rules": [
+    "Collecting a shield grants one shield point (maximum one)",
+    "A spike hit with a shield consumes the shield and the run continues",
+    "Shields only spawn once difficulty reaches shield_min_level",
+    "Panel fairness never relies on shields"
+  ],
+  "parameters": [
+    {"name": "shield_chance", "type": "float", "source": "FoldbackTuning.shield_chance"},
+    {"name": "shield_min_level", "type": "float", "source": "FoldbackTuning.shield_min_level"}
+  ],
+  "events": ["shield_collected", "shield_broken"],
+  "implementation": ["res://examples/foldback/scripts/sim/foldback_sim.gd", "res://addons/opengamekit/gameplay/health.gd"],
+  "tests": ["res://tests/godot/foldback/test_foldback_sim.gd", "res://tests/godot/framework/test_health.gd"]
+}
